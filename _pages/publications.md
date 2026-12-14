@@ -4,6 +4,9 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
+**Hardcastle, L.**, Roy, A., Samartsidis, P. (2026). Tensor decomposed factor loadings for time-varying covariance estimation and counterfactual imputation. arXiv preprint arxiv:2612.16609, URL: [https://arxiv.org/abs/2612.16609]
+
+Shiba, H., **Hardcastle, L.**, & Kamatani, K. (2026). Sticky Manifold Piecewise Deterministic Monte Carlo for Bayesian Model Averaging. arXiv preprint arXiv:2611.17008, URL: [https://arxiv.org/abs/2611.17008]
 
 **Hardcastle, L.**, Livingstone, S., Baio, G. Diffusion piecewise exponential models for survival extrapolation using Piecewise Deterministic Monte Carlo. 2025, URL: [https://arxiv.org/abs/2505.05932](https://arxiv.org/abs/2505.05932)
 
